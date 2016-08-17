@@ -20,6 +20,7 @@ It will link to external, open licensed references, a "bank" of activities, and 
 ## What's Up, Documentation?
 
 * [GitHub Editing]
+* [GitHub Tracking]
 * [Wordpress Version]
 * [Suggestion Form]
 
