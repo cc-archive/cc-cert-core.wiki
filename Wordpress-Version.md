@@ -4,9 +4,9 @@ You must be using the Text mode in the Wordpress editor (tab in top right of edi
 
 For a module, everything in the Markdown except the title should be pasted after the first two shortcodes (these provide the top and sidebar navigation)- content should be put following:
 
-   [pagelist child_of="58386" depth="1" class="topnav"]
+   `[pagelist child_of="58386" depth="1" class="topnav"]`
 
-   [modnav title="Core Certification" type="module"]
+   `[modnav title="Core Certification" type="module"]`
 
 Markdown goes into Wordpress...
 
