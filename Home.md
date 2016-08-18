@@ -1,3 +1,5 @@
+## Creative Commons Certification Content Flow
+
 Within are ideas and pseudo-documentation for both process and potential structure/flow for a GitHub managed publishing model. This is a wiki, so jump in and make it better!
 
 ![Flow Model](https://github.com/creativecommons/cc-cert-map/blob/master/img/cc-cert-flow-v2.jpg)
