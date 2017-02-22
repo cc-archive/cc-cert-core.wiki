@@ -1,4 +1,4 @@
-### CC Certification Links
+### CC Cert Links
 
 * [Project Site](http://certificates.creativecommons.org)
 * Certifications Wordpress 
