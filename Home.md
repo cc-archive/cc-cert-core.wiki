@@ -10,8 +10,9 @@ As a reference, see [Mastering Markdown](https://guides.github.com/features/mast
 
 * [[GitHub Editing]]
 * [[Markdown Specific for CC Certifications]]
+* [[License Footer]]
 * [[GitHub Tracking]]
-* [[Wordpress Version]]
+
 
 
 
