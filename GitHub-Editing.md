@@ -7,6 +7,8 @@ Enter with the main Certificate entry points for each certification:
 * [Education](https://github.com/creativecommons/cc-cert-edu/blob/master/index.md)
 * [Government](https://github.com/creativecommons/cc-cert-gov/blob/master/index.md)
 
+Each one has a `template.md` file you can use to copy and use as a starter for new units
+
 When viewing any page it can be edited by clicking the pencil icon. For example, see the [unit for Copyright Basics](https://github.com/creativecommons/cc-cert-core/blob/master/contents/copyright/basics.md)
 
 ![Editing in GitHub](https://github.com/creativecommons/cc-cert-map/blob/master/img/editing-copyright-gh.jpg)
