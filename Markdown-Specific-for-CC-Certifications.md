@@ -13,7 +13,7 @@ This will appear simply in Markdown, but in CSS on display sites we can make it 
     ##### For Your Personal Learning Toolkit
     *1-3 sentences about what to do.*
 
-    ##### Discussion Break
+    ##### Discuss It
     *1-3 sentences about doing something social.*
 
 
