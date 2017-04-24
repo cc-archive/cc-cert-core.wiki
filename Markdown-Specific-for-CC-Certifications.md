@@ -6,6 +6,17 @@ The first line must always be a top level heading:
 
     # The Big Groovy Unit on Licenses
 
+## Callout Boxes
+
+This will appear simply in Markdown, but in CSS on display sites we can make it more distinct. Use these for interspersed suggestions for when to add something to the Personal Learning Toolkit or a social activity, use the H5 heading following by a sentence in *italic*.
+
+    ##### For Your Personal Learning Toolkit
+    *1-3 sentences about what to do.*
+
+    ##### Discussion Break
+    *1-3 sentences about doing something social.*
+
+
 ## Images and Markdown for display / attribution
 
 All images should be organized in the `images` directory- general images at the top and use a subdirectory for the modules. Please name all images with simple, clear names, preferably lower case like `fair-use-4-factors.jpg` or `oer-remix-game.jpg`
