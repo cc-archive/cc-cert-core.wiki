@@ -94,4 +94,10 @@ Include the URL for a YouTube or vimeo on a blank line followed by an attributio
      by [Creative Commons](https://vimeo.com/creativecommonsvideos) 
      is licensed under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0)*
 
+### Link from an image (e.g. screenshot of video)
+
+    [![A Shared Culture video screenshot]
+    (https://github.com/creativecommons/cc-cert-core/blob/master/images/licenses/shared-culture-video.jpg 
+    "A Shared Culture video screenshot")]
+    (https://creativecommons.org/about/videos/a-shared-culture/)
 
